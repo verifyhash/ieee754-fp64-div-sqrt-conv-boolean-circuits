@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these IEEE-754 binary64 Boolean circuits, please cite this release."
+title: "IEEE-754 Binary64 (FP64) Division, Square Root, and Int64 Conversion Zero-NOT Boolean Circuits (8 Circuits: FP-sqrt 3,683A / 24.84x Smaller, FP-div 7,923A / 10.38x Smaller vs Bristol Fashion)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ieee754-fp64-div-sqrt-conv-boolean-circuits"

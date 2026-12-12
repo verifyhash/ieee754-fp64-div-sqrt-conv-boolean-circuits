@@ -1,0 +1,25 @@
+{
+  "title": "IEEE-754 Binary64 (FP64) Division, Square Root, and Int64 Conversion Zero-NOT Boolean Circuits (8 Circuits: FP-sqrt 3,683A / 24.84x Smaller, FP-div 7,923A / 10.38x Smaller vs Bristol Fashion)",
+  "upload_type": "software",
+  "description": "<p>Eight verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} implementing IEEE-754 binary64 floating-point division (fp64_div), square root (fp64_sqrt), float-to-int64 (fp64_f2i), and int64-to-float (fp64_i2f) with exact roundTiesToEven, full subnormal support, signed zeros, +-Inf, and canonical quiet NaN, strictly improving on Bristol Fashion MPC-Circuits by 1.08x to 26.24x across AND count, total gates, AND-depth, and gate depth. Highlights: fp64_sqrt (min_and: 3,683 AND / 13,508 gates / AD=1,530, 24.84x fewer ANDs than 91,504; min_ad: 9,340 AND / AD=350 / GD=712, 18.59x shallower AD and 26.24x shallower GD); fp64_div (min_and: 7,923 AND / 31,171 gates / AD=3,028, 10.38x fewer ANDs than 82,269; min_ad: 21,044 AND / AD=447 / GD=905, 8.10x shallower AD and 11.44x shallower GD); fp64_i2f (min_and: 703 AND / AD=145, 3.44x smaller; min_ad: 920 AND / AD=39, 5.28x shallower); fp64_f2i (min_and: 765 AND / AD=87, 1.92x smaller; min_ad: 1,017 AND / AD=37, 2.54x shallower).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP64",
+    "floating-point",
+    "division",
+    "square root",
+    "Boolean circuit",
+    "Bristol Fashion",
+    "MPC",
+    "FHE",
+    "PPML",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}
